@@ -1,0 +1,8 @@
+Total Sales = SUM(RetailSales[Sales])
+Total Profit = SUM(RetailSales[Profit])
+Total Orders = COUNTROWS(RetailSales)
+Average Order Value = DIVIDE([Total Sales], [Total Orders])
+Profit Margin % = DIVIDE([Total Profit], [Total Sales])
+Total Quantity = SUM(RetailSales[Quantity])
+Sales LY = CALCULATE([Total Sales], SAMEPERIODLASTYEAR(RetailSales[OrderDate]))
+YoY Growth % = DIVIDE([Total Sales] - [Sales LY], [Sales LY])
